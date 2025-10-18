@@ -2,209 +2,217 @@
 <html lang="ru">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Listing Tracker - актуальная информация о новых листингах криптовалют на Binance, Bybit, OKX и других биржах">
     <meta name="keywords" content="листинг, криптовалюта, биржа, трекер, новые монеты, Binance, Bybit, OKX">
     <title>Listing Tracker - отслеживание новых листингов</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header>
-    <h1>Listing Tracker</h1>
-    <nav>
-        <ul>
-            <li><a href="#upcoming">Предстоящие</a></li>
-            <li><a href="#recent">Недавние</a></li>
-            <li><a href="#exchanges">Биржи</a></li>
-            <li><a href="#faq">FAQ</a></li>
-            <li><a href="#about">О проекте</a></li>
-        </ul>
-    </nav>
+<header class="header">
+    <div class="header__nav">
+        <img src="img/logo.svg" alt="Логотип Listing Tracker" width="64" height="64" class="mb-2" />
+        <h1 class="mb-2">Listing Tracker</h1>
+        <nav class="nav">
+            <ul class="nav__list">
+                <li><a class="nav__link" href="#upcoming">Предстоящие</a></li>
+                <li><a class="nav__link" href="#recent">Недавние</a></li>
+                <li><a class="nav__link" href="#exchanges">Биржи</a></li>
+                <li><a class="nav__link" href="#faq">FAQ</a></li>
+                <li><a class="nav__link" href="#about">О проекте</a></li>
+            </ul>
+        </nav>
+    </div>
 </header>
 
-<main>
-    <section id="exchanges">
+<main class="main">
+
+    <section id="supported-exchanges" class="supported-exchanges">
+        <h2>Поддерживаемые биржи</h2>
+        <figure>
+            <p class="supported-exchanges__logos">
+                <img class="supported-exchanges__logo" src="img/binance.png" alt="Binance" width="72" height="72">
+                <img class="supported-exchanges__logo" src="img/bybit.png" alt="Bybit" width="72" height="72">
+                <img class="supported-exchanges__logo" src="img/okx.png" alt="OKX" width="72" height="72">
+                <img class="supported-exchanges__logo" src="img/kucoin.png" alt="KuCoin" width="72" height="72">
+                <img class="supported-exchanges__logo" src="img/gateio.png" alt="Gate.io" width="72" height="72">
+                <img class="supported-exchanges__logo" src="img/mexc.png" alt="MEXC" width="72" height="72">
+            </p>
+            <figcaption class="image-caption">Логотипы поддерживаемых бирж.</figcaption>
+        </figure>
+    </section>
+
+    <section id="exchanges" class="exchanges">
         <h2>Выбор биржи</h2>
-        <form>
-            <fieldset>
-                <legend>Выберите биржи для отображения:</legend>
-                <label>
-                    <input type="checkbox" name="exchange" value="binance" checked> Binance
+        <form class="exchanges__form form">
+            <fieldset class="form__fieldset">
+                <legend class="form__legend">Выберите бирж для отображения:</legend>
+                <label class="form__label">
+                    <input class="form__checkbox" type="checkbox" name="exchange" value="binance" checked> Binance
                 </label>
-                <label>
-                    <input type="checkbox" name="exchange" value="bybit" checked> Bybit
+                <label class="form__label">
+                    <input class="form__checkbox" type="checkbox" name="exchange" value="bybit" checked> Bybit
                 </label>
-                <label>
-                    <input type="checkbox" name="exchange" value="okx" checked> OKX
+                <label class="form__label">
+                    <input class="form__checkbox" type="checkbox" name="exchange" value="okx" checked> OKX
                 </label>
-                <label>
-                    <input type="checkbox" name="exchange" value="kucoin"> KuCoin
+                <label class="form__label">
+                    <input class="form__checkbox" type="checkbox" name="exchange" value="kucoin"> KuCoin
                 </label>
-                <label>
-                    <input type="checkbox" name="exchange" value="gateio"> Gate.io
+                <label class="form__label">
+                    <input class="form__checkbox" type="checkbox" name="exchange" value="gateio"> Gate.io
                 </label>
-                <label>
-                    <input type="checkbox" name="exchange" value="mexc"> MEXC
+                <label class="form__label">
+                    <input class="form__checkbox" type="checkbox" name="exchange" value="mexc"> MEXC
                 </label>
             </fieldset>
         </form>
     </section>
 
-    <section id="upcoming">
+    <section id="upcoming" class="listing-section">
         <h2>Предстоящие листинги</h2>
 
-        <article>
-            <h3>Quantum AI (QAI)</h3>
-            <p><strong>Биржа:</strong> Binance</p>
-            <p><strong>Дата:</strong> <time datetime="2024-01-20T14:00">20 января 14:00 UTC</time></p>
-            <p><em>Торговые пары:</em> QAI/USDT, QAI/BTC</p>
-            <p><ins>Новая информация:</ins> Добавлена торговая пара QAI/ETH</p>
+        <article class="listing-card">
+            <h3 class="listing-card__title">Quantum AI (QAI)</h3>
+            <p class="listing-card__exchange"><strong>Биржа:</strong> Binance</p>
+            <p class="listing-card__date"><strong>Дата:</strong> <time datetime="2024-01-20T14:00">20 января 14:00 UTC</time></p>
+            <p class="listing-card__pairs"><em>Торговые пары:</em> QAI/USDT, QAI/BTC</p>
+            <p class="text--inserted"><ins>Новая информация:</ins> Добавлена торговая пара QAI/ETH</p>
         </article>
 
-        <article>
-            <h3>Neural Protocol (NRP)</h3>
-            <p><strong>Биржа:</strong> Bybit</p>
-            <p><strong>Дата:</strong> <time datetime="2024-01-22T10:00">22 января 10:00 UTC</time></p>
-            <p>Первоначально планировался на <del>18 января</del></p>
+        <article class="listing-card">
+            <h3 class="listing-card__title">Neural Protocol (NRP)</h3>
+            <p class="listing-card__exchange"><strong>Биржа:</strong> Bybit</p>
+            <p class="listing-card__date"><strong>Дата:</strong> <time datetime="2024-01-22T10:00">22 января 10:00 UTC</time></p>
+            <p class="text--deleted">Первоначально планировался на <del>18 января</del></p>
         </article>
 
-        <article>
-            <h3>Meta Gaming (MGAME)</h3>
-            <p><strong>Биржа:</strong> OKX</p>
-            <p><strong>Дата:</strong> <time datetime="2024-01-25T16:30">25 января 16:30 UTC</time></p>
-            <p><strong>Важно:</strong> Только спот-торговля</p>
+        <article class="listing-card">
+            <h3 class="listing-card__title">Meta Gaming (MGAME)</h3>
+            <p class="listing-card__exchange"><strong>Биржа:</strong> OKX</p>
+            <p class="listing-card__date"><strong>Дата:</strong> <time datetime="2024-01-25T16:30">25 января 16:30 UTC</time></p>
+            <p class="text--important"><strong>Важно:</strong> Только спот-торговля</p>
         </article>
 
-        <article>
-            <h3>Stellar Finance (STFI)</h3>
-            <p><strong>Биржа:</strong> KuCoin</p>
-            <p><strong>Дата:</strong> <time datetime="2024-01-28T12:00">28 января 12:00 UTC</time></p>
-            <p><em>Торговые пары:</em> STFI/USDT</p>
+        <article class="listing-card">
+            <h3 class="listing-card__title">Stellar Finance (STFI)</h3>
+            <p class="listing-card__exchange"><strong>Биржа:</strong> KuCoin</p>
+            <p class="listing-card__date"><strong>Дата:</strong> <time datetime="2024-01-28T12:00">28 января 12:00 UTC</time></p>
+            <p class="listing-card__pairs"><em>Торговые пары:</em> STFI/USDT</p>
         </article>
 
-        <article>
-            <h3>Ocean Protocol (OCN)</h3>
-            <p><strong>Биржа:</strong> Gate.io</p>
-            <p><strong>Дата:</strong> <time datetime="2024-01-30T09:00">30 января 09:00 UTC</time></p>
+        <article class="listing-card">
+            <h3 class="listing-card__title">Ocean Protocol (OCN)</h3>
+            <p class="listing-card__exchange"><strong>Биржа:</strong> Gate.io</p>
+            <p class="listing-card__date"><strong>Дата:</strong> <time datetime="2024-01-30T09:00">30 января 09:00 UTC</time></p>
         </article>
     </section>
 
-    <section id="recent">
+    <section id="recent" class="listing-section">
         <h2>Недавние листинги</h2>
 
-        <article>
-            <h3>Web3 Foundation (W3F)</h3>
-            <p><strong>Биржа:</strong> Binance</p>
-            <p><strong>Дата листинга:</strong> 15 января 2024</p>
-            <p><strong>Изменение цены:</strong> +32% с листинга</p>
+        <article class="listing-card">
+            <h3 class="listing-card__title">Web3 Foundation (W3F)</h3>
+            <p class="listing-card__exchange"><strong>Биржа:</strong> Binance</p>
+            <p class="listing-card__date"><strong>Дата листинга:</strong> 15 января 2024</p>
+            <p class="listing-card__change--positive"><strong>Изменение цены:</strong> +32% с листинга</p>
         </article>
 
-        <article>
-            <h3>DeFi Alliance (DFA)</h3>
-            <p><strong>Биржа:</strong> Bybit</p>
-            <p><strong>Дата листинга:</strong> 12 января 2024</p>
-            <p><strong>Изменение цены:</strong> -8% с листинга</p>
+        <article class="listing-card">
+            <h3 class="listing-card__title">DeFi Alliance (DFA)</h3>
+            <p class="listing-card__exchange"><strong>Биржа:</strong> Bybit</p>
+            <p class="listing-card__date"><strong>Дата листинга:</strong> 12 января 2024</p>
+            <p class="listing-card__change--negative"><strong>Изменение цены:</strong> -8% с листинга</p>
         </article>
 
-        <article>
-            <h3>Crypto Venture (CVT)</h3>
-            <p><strong>Биржа:</strong> OKX</p>
-            <p><strong>Дата листинга:</strong> 10 января 2024</p>
-            <p><strong>Особенности:</strong> <em>Высокая волатильность в первые часы</em></p>
+        <article class="listing-card">
+            <h3 class="listing-card__title">Crypto Venture (CVT)</h3>
+            <p class="listing-card__exchange"><strong>Биржа:</strong> OKX</p>
+            <p class="listing-card__date"><strong>Дата листинга:</strong> 10 января 2024</p>
+            <p class="listing-card__pairs"><strong>Особенности:</strong> <em>Высокая волатильность в первые часы</em></p>
         </article>
 
-        <article>
-            <h3>Neo Token (NEO)</h3>
-            <p><strong>Биржа:</strong> KuCoin</p>
-            <p><strong>Дата листинга:</strong> 8 января 2024</p>
-            <p><strong>Изменение цены:</strong> +15% с листинга</p>
+        <article class="listing-card">
+            <h3 class="listing-card__title">Neo Token (NEO)</h3>
+            <p class="listing-card__exchange"><strong>Биржа:</strong> KuCoin</p>
+            <p class="listing-card__date"><strong>Дата листинга:</strong> 8 января 2024</p>
+            <p class="listing-card__change--positive"><strong>Изменение цены:</strong> +15% с листинга</p>
         </article>
 
-        <article>
-            <h3>Polygon Labs (POL)</h3>
-            <p><strong>Биржа:</strong> Gate.io</p>
-            <p><strong>Дата листинга:</strong> 5 января 2024</p>
-            <p><strong>Изменение цены:</strong> +25% с листинга</p>
+        <article class="listing-card">
+            <h3 class="listing-card__title">Polygon Labs (POL)</h3>
+            <p class="listing-card__exchange"><strong>Биржа:</strong> Gate.io</p>
+            <p class="listing-card__date"><strong>Дата листинга:</strong> 5 января 2024</p>
+            <p class="listing-card__change--positive"><strong>Изменение цены:</strong> +25% с листинга</p>
         </article>
 
-        <article>
-            <h3>Avalanche Dex (AVDX)</h3>
-            <p><strong>Биржа:</strong> MEXC</p>
-            <p><strong>Дата листинга:</strong> 3 января 2024</p>
-            <p><strong>Изменение цены:</strong> -5% с листинга</p>
+        <article class="listing-card">
+            <h3 class="listing-card__title">Avalanche Dex (AVDX)</h3>
+            <p class="listing-card__exchange"><strong>Биржа:</strong> MEXC</p>
+            <p class="listing-card__date"><strong>Дата листинга:</strong> 3 января 2024</p>
+            <p class="listing-card__change--negative"><strong>Изменение цены:</strong> -5% с листинга</p>
         </article>
     </section>
 
-    <section id="about">
+    <section id="about" class="about">
         <h2>О проекте</h2>
         <article>
             <p><strong>Listing Tracker</strong> - это агрегатор информации о листингах криптовалют на различных биржах.</p>
 
-            <blockquote>
+            <blockquote class="about__quote">
                 "В крипте <em>время решает всё</em>. Получение информации о листингах на несколько секунд раньше может существенно повлиять на вашу торговую стратегию."
-                <cite>— Основатель проекта</cite>
+                <cite class="about__cite">— Основатель проекта</cite>
             </blockquote>
 
             <p>Мы используем <strong>автоматический мониторинг</strong> официальных каналов бирж и <ins>ручную проверку</ins> всей информации.</p>
             <p>Ранее мы <del>полагались только на автоматический парсинг</del>, но теперь комбинируем разные методы для максимальной точности.</p>
 
             <h3>Наши преимущества:</h3>
-            <ul>
-                <li>Мгновенные уведомления о новых листингах</li>
-                <li>Покрытие всех основных бирж</li>
-                <li>Точные даты и время</li>
-                <li>Информация о торговых парах</li>
+            <ul class="about__list">
+                <li class="about__list-item">Мгновенные уведомления о новых листингах</li>
+                <li class="about__list-item">Покрытие всех основных бирж</li>
+                <li class="about__list-item">Точные даты и время</li>
+                <li class="about__list-item">Информация о торговых парах</li>
             </ul>
         </article>
     </section>
 
-    <section id="faq">
+    <section id="faq" class="faq">
         <h2>Часто задаваемые вопросы (FAQ)</h2>
 
-        <article>
+        <article class="faq__item">
             <h3>Как часто обновляется информация о листингах?</h3>
             <p>Информация обновляется <strong>каждую секунду</strong>. Мы напрямую подключаемся по сокету к биржам.</p>
         </article>
 
-        <article>
+        <article class="faq__item">
             <h3>Насколько точны даты листингов?</h3>
             <p>Даты указываются на основе официальной информации от бирж. Однако даты могут меняться, о чем мы сразу сообщаем через пометку <del>старая дата</del> и <ins>новая дата</ins>.</p>
         </article>
 
-        <article>
-            <h3>Какие биржи вы отслеживаете?</h3>
-            <p>В настоящее время мы отслеживаем <strong>8 основных бирж</strong>:
-            <ul>
-                <li>Binance</li>
-                <li>Bybit</li>
-                <li>OKX</li>
-                <li>KuCoin</li>
-                <li>Gate.io</li>
-                <li>HTX</li>
-                <li>MEXC</li>
-                <li>Bitget</li>
-            </ul>
-            </p>
-        </article>
-
-        <article>
+        <article class="faq__item">
             <h3>Как получать уведомления о новых листингах?</h3>
-            <p>Никак</p>
+            <p>Soon</p>
         </article>
     </section>
 </main>
 
-<footer>
-    <address>
-        <p>Контакты: <a href="mailto:info@listing-tracker.com">info@listing-tracker.com</a></p>
-        <p>Telegram: <a href="https://t.me/listing_tracker">@listing_tracker</a></p>
-    </address>
-    <p>&copy; 2024 Listing Tracker. Все права защищены.</p>
-    <nav>
-        <ul>
-            <li><a href="#privacy">Политика конфиденциальности</a></li>
-            <li><a href="#terms">Условия использования</a></li>
-        </ul>
-    </nav>
+<footer class="footer">
+    <div class="footer__content">
+        <address class="footer__address">
+            <p>Контакты: <a class="footer__link" href="mailto:info@listing-tracker.com">info@listing-tracker.com</a></p>
+            <p>Telegram: <a class="footer__link" href="https://t.me/listing_tracker">@listing_tracker</a></p>
+        </address>
+        <p>&copy; 2024 Listing Tracker. Все права защищены.</p>
+        <nav class="footer__nav">
+            <ul class="footer__list">
+                <li><a class="footer__link" href="#privacy">Политика конфиденциальности</a></li>
+                <li><a class="footer__link" href="#terms">Условия использования</a></li>
+            </ul>
+        </nav>
+    </div>
 </footer>
 </body>
 </html>
